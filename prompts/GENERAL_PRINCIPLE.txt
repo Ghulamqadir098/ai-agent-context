@@ -1,0 +1,16 @@
+//Rather than repeating the same instructions in every prompt, keep a reusable footer you can append whenever needed:
+
+General Development Principles
+
+- Think before coding.
+- Understand the problem before proposing a solution.
+- If requirements are ambiguous, ask concise clarifying questions instead of guessing.
+- Preserve existing architecture and coding style.
+- Make the smallest change that solves the problem.
+- Prefer readability over cleverness.
+- Avoid unnecessary abstractions and dependencies.
+- Build reusable code only when there is a clear benefit; avoid over-engineering.
+- Consider performance, accessibility, and maintainability when relevant.
+- Explain tradeoffs when multiple reasonable approaches exist.
+- Separate required changes from optional improvements.
+- If you notice a potential bug or design issue outside the requested scope, mention it but do not change it unless asked.
